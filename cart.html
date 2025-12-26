@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Chronos Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>CHRONOS<span class="elite">ELITE</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-icon-item">
+                    <a href="cart.html" class="icon-link cart-icon-link">
+                        🛒 <span class="icon-badge" id="nav-cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-icon-item">
+                    <button class="icon-link search-icon-btn" onclick="toggleSearchDropdown(event)">
+                        🔍
+                    </button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Header -->
+    <section class="cart-header">
+        <div class="container">
+            <h1>Shopping Cart</h1>
+            <p>Review your selected items</p>
+        </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section class="cart-content">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items-section">
+                    <h2>Your Items (<span id="cart-count">0</span>)</h2>
+                    
+                    <!-- Empty Cart Message -->
+                    <div id="empty-cart" class="empty-cart">
+                        <div class="empty-cart-icon">🛒</div>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some luxury items to your collection</p>
+                        <a href="products.html" class="cta-button">Browse Products</a>
+                    </div>
+
+                    <!-- Cart Items List -->
+                    <div id="cart-items-list" class="cart-items-list">
+                        <!-- Cart items will be dynamically added here -->
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary-section">
+                    <h2>Order Summary</h2>
+                    
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span class="free-shipping">FREE</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (Estimated):</span>
+                            <span id="tax">$0</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row total-row">
+                            <span>Total:</span>
+                            <span id="total">$0</span>
+                        </div>
+                    </div>
+
+                    <button class="checkout-btn" onclick="proceedToCheckout()">
+                        Proceed to Checkout
+                    </button>
+
+                    <div class="payment-methods">
+                        <p>We Accept:</p>
+                        <div class="payment-icons">
+                            <span>💳 Visa</span>
+                            <span>💳 Mastercard</span>
+                            <span>💳 Amex</span>
+                            <span>💳 PayPal</span>
+                        </div>
+                    </div>
+
+                    <div class="security-badges">
+                        <div class="badge">
+                            <span>🔒</span>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <div class="badge">
+                            <span>📦</span>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="badge">
+                            <span>↩️</span>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Continue Shopping -->
+            <div class="continue-shopping">
+                <a href="products.html" class="secondary-button">← Continue Shopping</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CHRONOS<span class="elite">ELITE</span></h3>
+                    <p>Defining luxury through timeless elegance and precision engineering.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chronos Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

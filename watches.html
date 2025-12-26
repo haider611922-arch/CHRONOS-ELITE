@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Watches - Chronos Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>CHRONOS<span class="elite">ELITE</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-icon-item">
+                    <a href="cart.html" class="icon-link cart-icon-link">
+                        🛒 <span class="icon-badge" id="nav-cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-icon-item">
+                    <button class="icon-link search-icon-btn" onclick="toggleSearchDropdown(event)">
+                        🔍
+                    </button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+                    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Horological Masterpieces</h2>
+            <h1 class="hero-title">Luxury Watches Collection</h1>
+            <p class="hero-description">Discover our exquisite range of premium timepieces crafted with precision</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Watches Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Watch 1 -->
+                <div class="watch-card" onclick="window.location.href='watch1.html'">
+                    <div class="card-image">
+                        <img src="./images/download (1).jpg" alt="Sovereign Chronograph">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Sovereign Chronograph</h3>
+                        <p class="watch-collection">Heritage Collection</p>
+                        <p class="watch-price">$12,500</p>
+                    </div>
+                </div>
+
+                <!-- Watch 2 -->
+                <div class="watch-card" onclick="window.location.href='watch2.html'">
+                    <div class="card-image">
+                        <img src="./images/image10.jpg" alt="Eclipse Automatic">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Eclipse Automatic</h3>
+                        <p class="watch-collection">Modern Series</p>
+                        <p class="watch-price">$8,900</p>
+                    </div>
+                </div>
+
+                <!-- Watch 3 -->
+                <div class="watch-card" onclick="window.location.href='watch3.html'">
+                    <div class="card-image">
+                        <img src="./images/new.jpg" alt="Prestige Diver">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Prestige Diver</h3>
+                        <p class="watch-collection">Sport Collection</p>
+                        <p class="watch-price">$15,800</p>
+                    </div>
+                </div>
+
+                <!-- Watch 4 -->
+                <div class="watch-card" onclick="window.location.href='watch4.html'">
+                    <div class="card-image">
+                        <img src="./images/img2.jpg" alt="Royal Aviator">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Royal Aviator</h3>
+                        <p class="watch-collection">Aviation Collection</p>
+                        <p class="watch-price">$19,200</p>
+                    </div>
+                </div>
+
+                <!-- Watch 5 -->
+                <div class="watch-card" onclick="window.location.href='watch5.html'">
+                    <div class="card-image">
+                        <img src="./images/im3.jpg" alt="Midnight Skeleton">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Midnight Skeleton</h3>
+                        <p class="watch-collection">Masterpiece Collection</p>
+                        <p class="watch-price">$28,500</p>
+                    </div>
+                </div>
+
+                <!-- Watch 6 -->
+                <div class="watch-card" onclick="window.location.href='watch6.html'">
+                    <div class="card-image">
+                        <img src="./images/watch6.jpg" alt="Ocean Explorer">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Ocean Explorer</h3>
+                        <p class="watch-collection">Professional Dive Collection</p>
+                        <p class="watch-price">$21,400</p>
+                    </div>
+                </div>
+
+                <!-- Watch 7 -->
+                <div class="watch-card" onclick="window.location.href='watch7.html'">
+                    <div class="card-image">
+                        <img src="./images/Relojes Mecánicos para Hombre.jpg" alt="Vintage Heritage">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Vintage Heritage</h3>
+                        <p class="watch-collection">Heritage Reissue</p>
+                        <p class="watch-price">$14,800</p>
+                    </div>
+                </div>
+
+                <!-- Watch 8 -->
+                <div class="watch-card" onclick="window.location.href='watch8.html'">
+                    <div class="card-image">
+                        <img src="./images/M watch.jpg" alt="Carbon Racer">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Carbon Racer</h3>
+                        <p class="watch-collection">Racing Collection</p>
+                        <p class="watch-price">$24,900</p>
+                    </div>
+                </div>
+
+                <!-- Watch 9 -->
+                <div class="watch-card" onclick="window.location.href='watch9.html'">
+                    <div class="card-image">
+                        <img src="./images/img5.jpg" alt="Lunar Phase">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Lunar Phase</h3>
+                        <p class="watch-collection">Astronomical Collection</p>
+                        <p class="watch-price">$32,500</p>
+                    </div>
+                </div>
+
+                <!-- Watch 10 -->
+                <div class="watch-card" onclick="window.location.href='watch10.html'">
+                    <div class="card-image">
+                        <img src="./images/img8.jpg" alt="Diamond Elegance">
+                        <div class="card-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="watch-name">Diamond Elegance</h3>
+                        <p class="watch-collection">High Jewelry Collection</p>
+                        <p class="watch-price">$48,900</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CHRONOS<span class="elite">ELITE</span></h3>
+                    <p>Defining luxury through timeless elegance and precision engineering.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chronos Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

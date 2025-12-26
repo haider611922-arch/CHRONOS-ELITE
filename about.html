@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Chronos Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>CHRONOS<span class="elite">ELITE</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-icon-item">
+                    <a href="cart.html" class="icon-link cart-icon-link">
+                        🛒 <span class="icon-badge" id="nav-cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-icon-item">
+                    <button class="icon-link search-icon-btn" onclick="toggleSearchDropdown(event)">
+                        🔍
+                    </button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Our Story</h2>
+            <h1 class="hero-title">Chronos Elite Legacy</h1>
+            <p class="hero-description">Defining luxury through timeless elegance and precision engineering since our inception</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>The Chronos Elite Story</h2>
+                    <p>Founded in 1895 in the heart of Geneva, Chronos Elite has been at the forefront of luxury watchmaking for over a century. Our commitment to excellence, precision, and timeless design has made us one of the most respected names in haute horlogerie.</p>
+                    <p>Each timepiece that bears the Chronos Elite name is a testament to our unwavering dedication to craftsmanship. Our master watchmakers combine traditional techniques passed down through generations with cutting-edge innovations to create watches that are not just instruments of time, but works of art.</p>
+                    <p>From our iconic Heritage Collection to the modern innovations of our Contemporary Series, every watch embodies our philosophy: that true luxury lies in the perfect balance of form, function, and feeling.</p>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1611329857570-f02f340e7378?w=800&q=80" alt="Watchmaking">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">⚙️</div>
+                    <h3>Craftsmanship</h3>
+                    <p>Every component is meticulously crafted and assembled by hand, ensuring exceptional quality and attention to detail in every timepiece.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💎</div>
+                    <h3>Excellence</h3>
+                    <p>We use only the finest materials and employ the most skilled artisans to create watches that stand the test of time.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌟</div>
+                    <h3>Innovation</h3>
+                    <p>While honoring traditional techniques, we continuously push boundaries with new technologies and design philosophies.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Integrity</h3>
+                    <p>We maintain the highest standards of authenticity and transparency in everything we do, from sourcing to sales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Section -->
+    <section class="manufacturing-section">
+        <div class="container">
+            <div class="manufacturing-content">
+                <div class="manufacturing-image">
+                    <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800&q=80" alt="Manufacturing">
+                </div>
+                <div class="manufacturing-text">
+                    <h2>Swiss Precision</h2>
+                    <p>Our state-of-the-art manufacture in Geneva brings together over 300 skilled craftspeople, each a master in their respective discipline. From movement assembly to case finishing, every step of the production process is performed with meticulous care.</p>
+                    <p>We maintain complete vertical integration, producing our own movements, cases, dials, and even developing proprietary alloys and materials. This allows us to maintain the highest standards of quality control and innovation.</p>
+                    <div class="manufacturing-stats">
+                        <div class="stat">
+                            <h3>129</h3>
+                            <p>Years of Heritage</p>
+                        </div>
+                        <div class="stat">
+                            <h3>300+</h3>
+                            <p>Master Craftspeople</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Proprietary Movements</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Experience Excellence</h2>
+            <p>Discover the timepiece that defines your legacy</p>
+            <a href="products.html" class="cta-button">Explore Our Collection</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CHRONOS<span class="elite">ELITE</span></h3>
+                    <p>Defining luxury through timeless elegance and precision engineering.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chronos Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

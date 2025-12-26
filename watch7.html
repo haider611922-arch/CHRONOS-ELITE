@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Heritage - Chronos Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>CHRONOS<span class="elite">ELITE</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-icon-item">
+                    <a href="cart.html" class="icon-link cart-icon-link">
+                        🛒 <span class="icon-badge" id="nav-cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-icon-item">
+                    <button class="icon-link search-icon-btn" onclick="toggleSearchDropdown(event)">
+                        🔍
+                    </button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span>Vintage Heritage</span>
+            </div>
+
+            <div class="product-layout">
+                <!-- Product Image -->
+                <div class="product-image-section">
+                    <div class="main-image">
+                        <img src="./images/Relojes Mecánicos para Hombre.jpg" alt="Vintage Heritage">
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="product-info-section">
+                    <div class="product-badge">Heritage Reissue</div>
+                    <h1 class="product-title">Vintage Heritage</h1>
+                    <p class="product-price">$14,800</p>
+                    
+                    <div class="product-description">
+                        <p>The Vintage Heritage is a faithful recreation of our iconic 1962 dress watch, meticulously restored and updated with modern reliability. This timepiece captures the elegant simplicity of mid-century design while incorporating contemporary watchmaking advances that ensure lasting precision.</p>
+                        <p>Featuring a beautifully aged cream dial with golden applied indices and blued steel hands, this 38mm watch exudes understated sophistication. The ultra-thin profile and hand-wound mechanical movement honor traditional watchmaking, while the domed sapphire crystal and refined finishing represent our commitment to excellence. Each piece comes with a certificate documenting its historical lineage.</p>
+                    </div>
+
+                    <!-- Specifications -->
+                    <div class="specifications">
+                        <h3>Specifications</h3>
+                        <div class="spec-grid">
+                            <div class="spec-item">
+                                <span class="spec-label">Case Material</span>
+                                <span class="spec-value">18K Rose Gold</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Case Diameter</span>
+                                <span class="spec-value">38mm</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Case Thickness</span>
+                                <span class="spec-value">9.2mm</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Movement</span>
+                                <span class="spec-value">Hand-Wound Cal. CE-1895</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Power Reserve</span>
+                                <span class="spec-value">56 Hours</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Crystal</span>
+                                <span class="spec-value">Domed Sapphire</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Strap Material</span>
+                                <span class="spec-value">Premium Crocodile Leather</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Water Resistance</span>
+                                <span class="spec-value">30m (3 ATM)</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Functions</span>
+                                <span class="spec-value">Hours, Minutes, Small Seconds</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Dial Finish</span>
+                                <span class="spec-value">Vintage Cream Enamel</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Heritage Edition</span>
+                                <span class="spec-value">1962 Reissue</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Warranty</span>
+                                <span class="spec-value">5 Years International</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <button class="add-to-cart-btn" onclick="addToCart('Vintage Heritage', 14800)">
+                        Add to Cart
+                    </button>
+
+                    <!-- Additional Info -->
+                    <div class="additional-info">
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Free worldwide shipping</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Authenticity certificate included</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>30-day return policy</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Historical lineage documentation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CHRONOS<span class="elite">ELITE</span></h3>
+                    <p>Defining luxury through timeless elegance and precision engineering.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chronos Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

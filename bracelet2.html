@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leather & Silver Bracelet - Chronos Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>CHRONOS<span class="elite">ELITE</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-icon-item">
+                    <a href="cart.html" class="icon-link cart-icon-link">
+                        🛒 <span class="icon-badge" id="nav-cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-icon-item">
+                    <button class="icon-link search-icon-btn" onclick="toggleSearchDropdown(event)">
+                        🔍
+                    </button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span>Leather & Silver Bracelet</span>
+            </div>
+
+            <div class="product-layout">
+                <!-- Product Image -->
+                <div class="product-image-section">
+                    <div class="main-image">
+                        <img src="./images/chain3.jpg" alt="Leather & Silver Bracelet">
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="product-info-section">
+                    <div class="product-badge">Men's Chains Collection</div>
+                    <h1 class="product-title">Leather & Silver Bracelet</h1>
+                    <p class="product-price">$450</p>
+                    
+                    <div class="product-description">
+                        <p>The Leather & Silver Bracelet masterfully blends natural materials with precious metal for a sophisticated casual look. This multi-strand design features genuine Italian leather in rich black, complemented by sterling silver accents and a distinctive magnetic clasp that makes wearing effortless.</p>
+                        <p>Handcrafted with meticulous attention to detail, each bracelet uses premium full-grain leather that develops a beautiful patina over time. The brushed sterling silver elements provide elegant contrast, while the triple-strand construction adds visual interest and dimension. Perfect for the modern man who values craftsmanship and individuality.</p>
+                    </div>
+
+                    <!-- Specifications -->
+                    <div class="specifications">
+                        <h3>Specifications</h3>
+                        <div class="spec-grid">
+                            <div class="spec-item">
+                                <span class="spec-label">Leather Material</span>
+                                <span class="spec-value">Italian Full-Grain Leather</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Metal Parts</span>
+                                <span class="spec-value">Sterling Silver 925</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Design</span>
+                                <span class="spec-value">Triple Strand</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Leather Color</span>
+                                <span class="spec-value">Black</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Length</span>
+                                <span class="spec-value">8 inches (20cm)</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Width</span>
+                                <span class="spec-value">12mm</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Clasp Type</span>
+                                <span class="spec-value">Magnetic Silver Clasp</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Weight</span>
+                                <span class="spec-value">22 grams</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Handmade</span>
+                                <span class="spec-value">Yes</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Warranty</span>
+                                <span class="spec-value">1 Year</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <button class="add-to-cart-btn" onclick="addToCart('Leather & Silver Bracelet', 450)">
+                        Add to Cart
+                    </button>
+
+                    <!-- Additional Info -->
+                    <div class="additional-info">
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Free worldwide shipping</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Handcrafted in Italy</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>30-day return policy</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✓</span>
+                            <span>Leather care kit included</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CHRONOS<span class="elite">ELITE</span></h3>
+                    <p>Defining luxury through timeless elegance and precision engineering.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a></li>
+                <li class="search-item">
+                    <button class="search-btn" onclick="toggleSearchDropdown(event)">🔍</button>
+                    <div class="search-dropdown" id="searchDropdown">
+                        <h4>Browse by Category</h4>
+                        <a href="watches.html" class="category-link">
+                            <span class="category-icon">⌚</span>
+                            <span>Luxury Watches</span>
+                        </a>
+                        <a href="rings.html" class="category-link">
+                            <span class="category-icon">💍</span>
+                            <span>Men's Rings</span>
+                        </a>
+                        <a href="bracelets.html" class="category-link">
+                            <span class="category-icon">📿</span>
+                            <span>Hand Chains</span>
+                        </a>
+                    </div>
+                </li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chronos Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
